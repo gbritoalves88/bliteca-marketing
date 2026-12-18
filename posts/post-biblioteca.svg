@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="1500" viewBox="0 0 1200 1500">
+  <title>BliTeca — Biblioteca</title>
+  <image x="0" y="0" width="1200" height="1500" href="https://raw.githubusercontent.com/gbritoalves88/bliteca-marketing/main/referencias/molde.png" xlink:href="https://raw.githubusercontent.com/gbritoalves88/bliteca-marketing/main/referencias/molde.png"/>
+  <defs><clipPath id="screen-cutout" clipPathUnits="userSpaceOnUse"><path d="M 503,220 L 852,214 L 821,1040 L 455,1025 Z"/></clipPath></defs>
+  <image x="494" y="215" width="368" height="827" transform="matrix(1 0 -0.05 1 11 0)" preserveAspectRatio="none" clip-path="url(#screen-cutout)" href="https://raw.githubusercontent.com/gbritoalves88/bliteca-marketing/main/prints/biblioteca/Screenshot_2026-12-17-14-20-24-400_com.bliteca.app.jpg" xlink:href="https://raw.githubusercontent.com/gbritoalves88/bliteca-marketing/main/prints/biblioteca/Screenshot_2026-12-17-14-20-24-400_com.bliteca.app.jpg"/>
+</svg>
